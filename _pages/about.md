@@ -1,6 +1,7 @@
 ---
 layout: about
-title: home
+title: Home
+subtitle: 한동엽
 permalink: /
 social: true
 selected_papers: false
@@ -9,12 +10,12 @@ announcements:
   enabled: false
 
 latest_posts:
-  enabled: true
+  enabled: false
   limit: 3
 ---
 
-I'm Dongyeob Han. I use this site to collect selected projects and occasional notes on computer graphics, rendering, and visual computing.
+I'm a master's student in the Visual Computing Lab at Ajou University, advised by Prof. Hyun Joon Shin.
 
-The portfolio is a work in progress. I'll add projects as they're ready to share, along with the ideas and experiments behind them.
+My interests lie in visual computing and applied mathematics, particularly computational imaging, numerical optimization, and scientific computing.
 
-You can find my code on [GitHub](https://github.com/n01r1r), browse [projects](/projects/), or read [notes](/blog/).
+I currently work on RAW image processing and inverse rendering.

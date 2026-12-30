@@ -3,7 +3,7 @@ layout: page
 title: Projects
 permalink: /projects/
 description: Selected work and experiments.
-nav: true
+nav: false
 nav_order: 1
 horizontal: true
 ---

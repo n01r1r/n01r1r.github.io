@@ -8,9 +8,9 @@ middle_name: ""
 last_name: Han
 contact_note: ""
 description: >
-  A home for my work, notes, and experiments in computer graphics and visual computing.
+  Dongyeob Han is a master's student at Ajou University working on RAW image processing and inverse rendering.
 footer_text: "Copyright 2026 Dongyeob Han. Built with Jekyll and al-folio."
-keywords: computer graphics, visual computing, portfolio, writing
+keywords: visual computing, applied mathematics, computational imaging, numerical optimization, scientific computing, RAW image processing, inverse rendering
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ""
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
